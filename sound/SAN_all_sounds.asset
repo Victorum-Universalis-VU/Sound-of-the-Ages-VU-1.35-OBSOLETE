@@ -12,10 +12,10 @@ sound = {
 	file = "SAN_age_of_absolutism.wav"
 }
 sound = {
-	name = SAN_a_of_revolutions
+	name = SAN_age_of_revolutions
 	file = "SAN_age_of_revolutions.wav"
 }
 sound = {
-	name = SAN_a_of_change
+	name = SAN_age_of_change
 	file = "SAN_age_of_change.wav"
 }
